@@ -21,6 +21,7 @@ A modern real-time chat application built with React and Vite 🚀
 * CSS
 * Firebase (if used)
 * Formik
+* Redux Toolkit
 
 ---
 
